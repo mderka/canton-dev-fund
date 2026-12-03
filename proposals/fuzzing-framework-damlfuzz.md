@@ -4,7 +4,7 @@
 **Status:** Submitted
 **Created:** 2026-03-05
 **Label:** daml-tooling
-**[Champion](https://github.com/canton-foundation/canton-dev-fund/blob/main/sig-directory.md):** @monsieurleberre (Matthieu Le Berre)
+**[Champion](https://github.com/canton-foundation/canton-dev-fund/blob/main/sig-directory.md):** @ali-abrar (Ali Abrar)
 **RFP:** [22: Daml Security Standards and Secure Development](https://github.com/canton-foundation/canton-dev-fund/blob/main/2026-2028-strategic-roadmap.md#security-assurance--incident-readiness)
 
 ---
